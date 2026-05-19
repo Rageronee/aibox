@@ -16,7 +16,7 @@ function ProfileHub({ onClose, points, setPoints }) {
   const [activeTab, setActiveTab] = useState('shop');
   const [vouchers, setVouchers] = useState(VOUCHERS);
   const toast = useToast();
-  
+
   const handleRedeemMerch = (item) => {
     if (points >= item.cost) {
       setPoints(prev => prev - item.cost);
@@ -39,18 +39,8 @@ function ProfileHub({ onClose, points, setPoints }) {
   return (
     <section className="min-h-screen bg-surface pt-28 pb-12 animate-[fadeIn_0.3s_ease-out] relative z-10 w-full flex flex-col justify-between overflow-x-hidden">
       <div className="absolute inset-0 bg-ambient -z-10"></div>
-      
-      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 w-full flex-1">
-        <div className="flex items-center justify-between mb-8">
-          <h1 className="text-4xl font-display-lg text-on-surface font-bold">AIBOX Hub</h1>
-          <button 
-            onClick={onClose}
-            className="flex items-center gap-2 bg-surface-container hover:bg-surface-variant px-6 py-3 rounded-full transition-all hover:-translate-y-1 shadow-sm hover:shadow-md"
-          >
-            <span className="material-symbols-outlined">close</span> Close Hub
-          </button>
-        </div>
 
+      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 w-full flex-1">
         <div className="flex flex-col lg:flex-row gap-8">
           {/* Left Column: Profile Card & Navigation */}
           <div className="w-full lg:w-1/3 flex flex-col gap-6">
@@ -60,7 +50,7 @@ function ProfileHub({ onClose, points, setPoints }) {
               </div>
               <h2 className="text-2xl font-headline-md font-bold">Afnan Risandi</h2>
               <p className="text-on-surface-variant mb-6 text-sm tracking-wide">Pro Member</p>
-              
+
               <div className="w-full bg-gradient-to-br from-[#0041c7] to-[#0255FD] p-6 rounded-3xl text-on-primary shadow-[0_20px_40px_rgba(0,65,199,0.2)] relative overflow-hidden group">
                 <div className="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-700"></div>
                 <div className="absolute -left-10 -bottom-10 w-32 h-32 bg-black/10 rounded-full blur-2xl"></div>
@@ -70,19 +60,19 @@ function ProfileHub({ onClose, points, setPoints }) {
             </div>
 
             <div className="glass-panel rounded-[2rem] p-4 flex flex-col gap-2">
-              <button 
+              <button
                 onClick={() => setActiveTab('shop')}
                 className={`flex items-center gap-4 px-6 py-4 rounded-xl font-label-sm transition-all ${activeTab === 'shop' ? 'bg-primary text-white shadow-lg shadow-primary/20 scale-[1.02]' : 'hover:bg-surface-container text-on-surface-variant hover:translate-x-1'}`}
               >
                 <span className="material-symbols-outlined">storefront</span> Rewards Shop
               </button>
-              <button 
+              <button
                 onClick={() => setActiveTab('vouchers')}
                 className={`flex items-center gap-4 px-6 py-4 rounded-xl font-label-sm transition-all ${activeTab === 'vouchers' ? 'bg-primary text-white shadow-lg shadow-primary/20 scale-[1.02]' : 'hover:bg-surface-container text-on-surface-variant hover:translate-x-1'}`}
               >
                 <span className="material-symbols-outlined">local_activity</span> My Vouchers ({vouchers.length})
               </button>
-              <button 
+              <button
                 onClick={() => setActiveTab('history')}
                 className={`flex items-center gap-4 px-6 py-4 rounded-xl font-label-sm transition-all ${activeTab === 'history' ? 'bg-primary text-white shadow-lg shadow-primary/20 scale-[1.02]' : 'hover:bg-surface-container text-on-surface-variant hover:translate-x-1'}`}
               >
@@ -107,7 +97,7 @@ function ProfileHub({ onClose, points, setPoints }) {
                       </div>
                       <h4 className="font-bold text-md text-on-surface line-clamp-1">{item.title}</h4>
                       <p className="text-primary font-bold mt-2 text-sm bg-primary/5 border border-primary/10 px-4 py-1.5 rounded-full">{item.cost} Pts</p>
-                      <button 
+                      <button
                         onClick={() => handleRedeemMerch(item)}
                         className="mt-6 w-full bg-surface-container hover:bg-primary hover:text-white text-on-surface py-3 rounded-xl font-bold transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-primary/30"
                       >
@@ -168,7 +158,7 @@ function ProfileHub({ onClose, points, setPoints }) {
           </div>
         </div>
       </div>
-      
+
       {/* Footer */}
       <footer className="w-full bg-[#faf8ff] border-t border-outline-variant/10 py-8 text-center text-on-surface-variant/60 text-sm font-medium mt-16">
         <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
