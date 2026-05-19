@@ -269,6 +269,11 @@ function LandingPage({ onNext }) {
           ))}
         </div>
       </section>
+
+      {/* Footer */}
+      <footer className="w-full bg-[#faf8ff] border-t border-outline-variant/10 py-8 text-center text-on-surface-variant/60 text-sm font-medium">
+        <p>© 2026 AIBOX Technologies. All rights reserved.</p>
+      </footer>
     </div>
   );
 }

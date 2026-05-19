@@ -37,10 +37,10 @@ function ProfileHub({ onClose, points, setPoints }) {
   };
 
   return (
-    <section className="min-h-screen fixed inset-0 z-[60] bg-surface pt-20 animate-[fadeIn_0.3s_ease-out] overflow-y-auto">
+    <section className="min-h-screen bg-surface pt-28 pb-12 animate-[fadeIn_0.3s_ease-out] relative z-10 w-full flex flex-col justify-between overflow-x-hidden">
       <div className="absolute inset-0 bg-ambient -z-10"></div>
       
-      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8">
+      <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 w-full flex-1">
         <div className="flex items-center justify-between mb-8">
           <h1 className="text-4xl font-display-lg text-on-surface font-bold">AIBOX Hub</h1>
           <button 
@@ -168,6 +168,13 @@ function ProfileHub({ onClose, points, setPoints }) {
           </div>
         </div>
       </div>
+      
+      {/* Footer */}
+      <footer className="w-full bg-[#faf8ff] border-t border-outline-variant/10 py-8 text-center text-on-surface-variant/60 text-sm font-medium mt-16">
+        <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+          <p>© 2026 AIBOX Technologies. All rights reserved.</p>
+        </div>
+      </footer>
     </section>
   );
 }
